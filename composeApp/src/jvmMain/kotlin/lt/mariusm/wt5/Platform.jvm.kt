@@ -1,4 +1,4 @@
-package lt.marius_m.wt5
+package lt.mariusm.wt5
 
 class JVMPlatform: Platform {
     override val name: String = "Java ${System.getProperty("java.version")}"

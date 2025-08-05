@@ -1,4 +1,4 @@
-package lt.marius_m.wt5
+package lt.mariusm.wt5
 
 import kotlin.test.Test
 import kotlin.test.assertEquals
