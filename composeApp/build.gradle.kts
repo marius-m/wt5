@@ -52,7 +52,11 @@ compose.desktop {
         mainClass = "lt.mariusm.wt5.MainKt"
 
         nativeDistributions {
-            targetFormats(TargetFormat.Dmg, TargetFormat.Msi, TargetFormat.Deb)
+            targetFormats(
+                TargetFormat.Dmg,
+//                TargetFormat.Msi,
+//                TargetFormat.Deb,
+            )
             packageName = "lt.mariusm.wt5"
             packageVersion = "${version}"
         }
